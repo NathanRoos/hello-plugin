@@ -1,0 +1,27 @@
+{
+  "name": "@kleffio/plugin-hello",
+  "version": "0.1.0",
+  "description": "Hello World plugin for the Kleff panel",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0",
+    "next": ">=15.0.0",
+    "@kleffio/sdk": "*"
+  },
+  "devDependencies": {
+    "@kleffio/sdk": "github:kleffio/plugin-sdk-js#v0.1.0",
+    "@types/react": "^19.0.0",
+    "next": "^15.0.0",
+    "react": "^19.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "~5.9.3"
+  }
+}
